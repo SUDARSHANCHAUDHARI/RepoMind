@@ -50,5 +50,6 @@ hosts are not supported.
 
 ## Icons
 
-Add `icon16.png`, `icon48.png`, `icon128.png` to this folder.
-You can generate them from any square logo image.
+The extension ships without icons, so Chrome shows its default one. To add your own, put
+`icon16.png`, `icon48.png` and `icon128.png` in this folder and list them under `icons` and
+`action.default_icon` in `manifest.json`.
