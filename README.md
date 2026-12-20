@@ -69,7 +69,7 @@ pnpm exec tsc --noEmit
 
 **JSON-mode responses make the UI predictable.** AI responses are requested as JSON objects and parsed into typed analysis sections. Fallback objects keep the UI usable if one agent fails.
 
-**Deployed on Cloudflare Pages** as a static export plus native Pages Functions. The frontend is a static export (`npx next build` → `out`); the former Next API routes (`analyze`, `generate`, `share`) run as Pages Functions under `functions/api/`, with the `nodejs_compat` flag for `Buffer` and the OpenAI SDK. Live at `repomind.sudarshantechlabs.com`.
+**Served by the shared `web-sites` Cloudflare Worker** as a static export plus Pages Functions compiled into the Worker. The frontend is a static export (`npx next build` → `out`); the former Next API routes (`analyze`, `generate`, `share`) run as Pages Functions under `functions/api/`, with the `nodejs_compat` flag for `Buffer` and the OpenAI SDK. Live at `repomind.web.sudarshantechlabs.com`.
 
 ## Features
 
@@ -155,7 +155,7 @@ Setup:
 4. Open any `github.com/owner/repo` page.
 5. Click the RepoMind extension icon.
 
-The extension calls `https://repomind.sudarshantechlabs.com` by default. To use another app URL
+The extension calls `https://repomind.web.sudarshantechlabs.com` by default. To use another app URL
 (for example `http://localhost:3000` in local development), set it on the extension's Options page.
 The popup needs your own OpenAI API key, also set on the Options page and stored only on that device.
 
