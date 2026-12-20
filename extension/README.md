@@ -30,7 +30,7 @@ shows a message and an **Open Options** button instead of calling the API.
 
 ## App URL
 
-The extension calls the deployed app at `https://repomind.sudarshantechlabs.com` by default
+The extension calls the deployed app at `https://repomind.web.sudarshantechlabs.com` by default
 (`DEFAULT_APP_URL` in `config.js`).
 
 To point it somewhere else, for example `http://localhost:3000` during local development:
@@ -43,7 +43,7 @@ The setting is stored in `chrome.storage.sync`, so it survives reloads of the un
 
 ## Permissions
 
-The extension has host permission for `https://repomind.sudarshantechlabs.com/*`, so the popup can
+The extension has host permission for `https://repomind.web.sudarshantechlabs.com/*`, so the popup can
 call the API without CORS headers. When you save a different app URL, Chrome asks for access to that
 site (any `https://` site or `http://localhost`); the URL is saved only if you allow it. Other `http://`
 hosts are not supported.
