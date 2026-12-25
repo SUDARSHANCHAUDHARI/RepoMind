@@ -6,6 +6,7 @@ node_modules/
 out/
 dist/
 .vercel/
+.wrangler/
 
 # TypeScript incremental build info
 tsconfig.tsbuildinfo
